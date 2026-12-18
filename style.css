@@ -1,0 +1,78 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  margin: 0;
+  padding: 16px;
+  color: #0f172a;
+}
+
+h1 {
+  text-align: center;
+  color: #1d4ed8;
+}
+
+.menu {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 16px 0;
+}
+
+button {
+  background: #1d4ed8;
+  color: white;
+  border: 0;
+  padding: 12px 18px;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button.choix {
+  display: block;
+  width: 100%;
+  margin: 8px 0;
+  background: white;
+  color: #0f172a;
+  border: 2px solid #dbeafe;
+  text-align: left;
+}
+
+input {
+  width: 100%;
+  padding: 14px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: 2px solid #dbeafe;
+  box-sizing: border-box;
+}
+
+.carte {
+  background: white;
+  border-radius: 14px;
+  padding: 18px;
+  margin: 10px 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.verbe {
+  font-size: 22px;
+  font-weight: bold;
+  color: #1d4ed8;
+}
+
+.flash {
+  min-height: 220px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  cursor: pointer;
+}
+
+.grand {
+  font-size: 34px;
+  font-weight: bold;
+}
